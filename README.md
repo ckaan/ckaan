@@ -1,9 +1,8 @@
-<br>
-<br>
-<img src="giphy.gif" align="right" width="300"/>
+
+
 
 # Hi, I'm Kaan 👋
-
+<img src="giphy.gif" align="right" width="300"/>
 Software engineering student at the University of Victoria and a full-stack developer.
 I am most interested in building software that solves real problems and that people
 actually use — not projects built just to showcase experience.
