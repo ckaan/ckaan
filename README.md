@@ -1,3 +1,7 @@
+<table>
+<tr>
+<td width="65%" valign="top">
+  
 # Hi, I'm Kaan 👋
 
 Software engineering student at the University of Victoria and a full-stack developer.
@@ -47,3 +51,12 @@ I bring the same discipline and teamwork from those into the way I work.
 
 ![gif](giphy.gif)
 
+
+</td>
+<td width="35%" valign="top">
+
+<img src="giphy.gif" width="100%"/>
+
+</td>
+</tr>
+</table>
