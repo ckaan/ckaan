@@ -1,4 +1,4 @@
-<img src="giphy.gif" align="right" width="300"/>
+<img src="giphy.gif" align="right" width="280"/>
 
 # Hi, I'm Kaan 👋
 
