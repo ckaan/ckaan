@@ -45,3 +45,5 @@ Three network programming projects implementing core networking and protocol con
 Outside of software, I've spent five years in theatre and stay active through sports.
 I bring the same discipline and teamwork from those into the way I work.
 
+![gif](giphy.gif)
+
