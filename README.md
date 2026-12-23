@@ -18,13 +18,6 @@ The more I become advanced, I want to focus on Quantum Computing & AI, Machine L
 
 ---
 
-### 🔧 Tech
-**Languages:** Java · Python · C# · C · TypeScript · SQL · MongoDB
-**Frameworks:** React · React Native · Next.js · Node.js · .NET · Django
-**Tools:** Git · Azure DevOps · Docker · Swagger (REST APIs) · n8n · Linux
-
----
-
 ### 🚀 Featured Work
 
 Most of my work comes from real jobs, a startup, and coursework rather than open-source,
