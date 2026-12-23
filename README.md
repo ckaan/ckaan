@@ -1,3 +1,5 @@
+<br>
+<br>
 <img src="giphy.gif" align="right" width="300"/>
 
 # Hi, I'm Kaan 👋
@@ -11,7 +13,6 @@ I like digging into unfamiliar codebases, learning what I need as I go, and buil
 quickly with modern tools while making a point of understanding what I ship.
 
 <br clear="right"/>
-<div style="clear: both;"></div>
 ---
 
 ### 🔧 Tech
