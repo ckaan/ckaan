@@ -14,7 +14,7 @@ quickly with modern tools while making a point of understanding what I ship.
 
 <br clear="right"/>
 
-
+---
 
 ### 🔧 Tech
 **Languages:** Java · Python · C# · C · TypeScript · SQL · MongoDB
