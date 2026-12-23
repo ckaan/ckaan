@@ -3,6 +3,7 @@
 
 # Hi, I'm Kaan 👋
 <img src="giphy.gif" align="right" width="300"/>
+
 Software engineering student at the University of Victoria and a full-stack developer.
 I am most interested in building software that solves real problems and that people
 actually use — not projects built just to showcase experience.
@@ -12,7 +13,8 @@ I like digging into unfamiliar codebases, learning what I need as I go, and buil
 quickly with modern tools while making a point of understanding what I ship.
 
 <br clear="right"/>
----
+
+
 
 ### 🔧 Tech
 **Languages:** Java · Python · C# · C · TypeScript · SQL · MongoDB
