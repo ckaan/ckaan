@@ -12,6 +12,8 @@ I work across the stack, and I am comfortable picking up tech I haven't used bef
 I like digging into unfamiliar codebases, learning what I need as I go, and building
 quickly with modern tools while making a point of understanding what I ship.
 
+The more I become advanced, I want to focus on Quantum Computing & AI, Machine Learning, Data Mining, Computer Networks and Communications.   
+
 <br clear="right"/>
 
 ---
