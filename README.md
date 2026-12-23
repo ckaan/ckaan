@@ -1,16 +1,16 @@
-<table>
-<tr>
-<td width="65%" valign="top">
-  
+<img src="giphy.gif" align="right" width="300"/>
+
 # Hi, I'm Kaan 👋
 
 Software engineering student at the University of Victoria and a full-stack developer.
 I am most interested in building software that solves real problems and that people
 actually use — not projects built just to showcase experience.
 
-I work across the stack, and I am comfortable picking up tech I haven not used before.
+I work across the stack, and I am comfortable picking up tech I haven't used before.
 I like digging into unfamiliar codebases, learning what I need as I go, and building
 quickly with modern tools while making a point of understanding what I ship.
+
+<br clear="right"/>
 
 ---
 
@@ -48,15 +48,3 @@ Three network programming projects implementing core networking and protocol con
 ### 🎭 Beyond Code
 Outside of software, I've spent five years in theatre and stay active through sports.
 I bring the same discipline and teamwork from those into the way I work.
-
-![gif](giphy.gif)
-
-
-</td>
-<td width="35%" valign="top">
-
-<img src="giphy.gif" width="100%"/>
-
-</td>
-</tr>
-</table>
